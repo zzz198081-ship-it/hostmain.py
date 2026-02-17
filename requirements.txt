@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+psutil
+requests
+Flask
+gunicorn
+eventlet
